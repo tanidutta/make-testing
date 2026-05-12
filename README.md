@@ -5,7 +5,7 @@ A lightweight, single-page invoice review UI that lets approvers view, edit, and
 ## Live Demo
 
 - **GitHub:** [tanidutta/make-testing](https://github.com/tanidutta/make-testing)
-- **Vercel:** [your-vercel-url-here](https://your-project.vercel.app)
+- **Vercel:** [make-testing](https://vercel.com/taniduttas-projects/make-testing/8Ka6XRKf1GL5i7BcNNTEq8vsDKE1)
 
 ## How It Works
 
